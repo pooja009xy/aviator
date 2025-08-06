@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prime-X Aviator</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: radial-gradient(circle at center, #1a1a1a, #000);
+      color: #fff;
+      position: relative;
+    }
+    body::before {
+      content: "PRIME X";
+      font-size: 10rem;
+      font-weight: 900;
+      color: rgba(255, 215, 0, 0.03);
+      position: absolute;
+      top: 30%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      white-space: nowrap;
+      pointer-events: none;
+      z-index: 0;
+    }
+    body::after {
+      content: "";
+      background: url('brrj.png-removebg-preview (1).png') no-repeat center center;
+      background-size: 60%;
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      opacity: 0.05;
+      z-index: 0;
+      pointer-events: none;
+    }
+    header {
+      background: linear-gradient(45deg, #8B0000, #FFD700);
+      padding: 40px 20px 80px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+      z-index: 1;
+    }
+    header::before {
+      content: "";
+      position: absolute;
+      top: -50%;
+      left: -50%;
+      width: 200%;
+      height: 200%;
+      background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, transparent 70%);
+      animation: backgroundMove 6s linear infinite;
+      z-index: 0;
+    }
+    @keyframes backgroundMove {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+    header img {
+      max-width: 100px;
+      animation: zoomLogo 3s ease-in-out infinite;
+      position: relative;
+      z-index: 1;
+    }
+    @keyframes zoomLogo {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.1); }
+    }
+    header h1 {
+      margin: 20px 0 10px;
+      font-size: 2.5rem;
+      color: #fff;
+      position: relative;
+      z-index: 1;
+    }
+    header p {
+      font-size: 1.2rem;
+      color: #ddd;
+      position: relative;
+      z-index: 1;
+    }
+    .tele-countdown {
+      margin-top: 15px;
+      position: relative;
+      z-index: 1;
+    }
+    .tele-countdown .btn {
+      margin: 10px 10px 5px;
+    }
+    .tele-info {
+      margin-top: 10px;
+      color: #FFD700;
+      font-weight: bold;
+    }
+    .channel-stats {
+      margin-top: 10px;
+      font-size: 1rem;
+      color: #fff;
+    }
+    .channel-stats span {
+      display: block;
+      margin-top: 5px;
+      color: #FFD700;
+    }
+    section {
+      padding: 40px 20px;
+      text-align: center;
+    }
+    .features {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+    }
+    .feature {
+      background-color: #111;
+      border: 2px solid #FFD700;
+      border-radius: 10px;
+      padding: 20px;
+      width: 300px;
+    }
+    .countdown {
+      font-size: 2rem;
+      color: #FFD700;
+    }
+    .btn {
+      background-color: #FFD700;
+      color: #000;
+      padding: 12px 25px;
+      text-decoration: none;
+      font-weight: bold;
+      border-radius: 5px;
+      display: inline-block;
+    }
+    footer {
+      background-color: #111;
+      padding: 20px;
+      text-align: center;
+      color: #999;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="pp.png" alt="Prime-X Logo">
+    <h1>Prime-X Aviator</h1>
+    <p>Win Big. Fly High. Game Smart.</p>
+    <div class="tele-countdown">
+      <a href="https://t.me/+HnDll_y57_hiMTNl" class="btn">Join Us on Telegram</a>
+      <div class="countdown" id="timer">10</div>
+      <div class="channel-stats">
+        <span>CHANNEL RATING (4.9/5)</span>
+        <span>99% Winning</span>
+        <span>Sure Shot Prediction</span>
+        <span>Winning Channel</span>
+      </div>
+    </div>
+  </header>
+
+  <section>
+    <h2>Why Choose Prime-X?</h2>
+    <div class="features">
+      <div class="feature">
+        <h3> Daily Signals</h3>
+        <p>Accurate Aviator predictions to boost your wins.</p>
+      </div>
+      <div class="feature">
+        <h3> Easy Deposit & Withdraw</h3>
+        <p>Seamless transactions with fast payouts.</p>
+      </div>
+      <div class="feature">
+        <h3> 100% Secure</h3>
+        <p>We value your privacy and safety above all.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2025 Prime-X Aviator. All rights reserved.
+  </footer>
+
+  <script>
+    let time = 10;
+    const timerElement = document.getElementById("timer");
+    const countdown = setInterval(() => {
+      time--;
+      timerElement.textContent = time;
+      if (time === 0) clearInterval(countdown);
+    }, 1000);
+  </script>
+</body>
+</html>
